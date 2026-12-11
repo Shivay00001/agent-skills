@@ -1,0 +1,20 @@
+name: user_gated_work
+title: Handle user-gated work without looping
+description: Probe sessions and credentials before gated work, do the work that is valid, bank the rest, and ask the user once with capped retries.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-7adfd548-86f0-4608-ad9b-e9382532724a
+  - message:assistant-msg-5ff0bd93-0c35-4ad9-80bc-d5a85c121186
+  measurement:
+    proxy_metric_id: credential_wrong_slot_paste_count
+    success_criterion: Zero credential handoffs in 14 days where the user pastes into a slot the pipeline does not read, and every credential connection claim is preceded by a live check returning the expected account identity.
+    window_days: 14
+  rationale: 'WHAT keeps failing: the AgentMail pipeline reads the custom.agentmail slot while the Secure Vault card was sent for custom.legacy-agentmail, so the user pasted the correct new key twice into the wrong slot and the live check kept showing the old suspended org (message:assistant-msg-7adfd548-86f0-4608-ad9b-e9382532724a), until a correct-slot card was sent and the live check returned visionquantech2@agentmail.to (message:assistant-msg-5ff0bd93-0c35-4ad9-80bc-d5a85c121186). WHY this change addresses it: user_gated_work already teaches probe-first, ask-once, safe routing and a two-attempt cap, but it does not require naming the exact slot the pipeline reads before sending a card or confirming the returned account identity after the paste before claiming connected. Adding those two checks at the inventory revision prevents the wrong-slot paste loop without changing any other method. Consolidation was reviewed across the 10 active learned skills with no merge proposed because the claim classes are distinct and batch_count_reconciliation, email_sent_header_verification, verify_before_claim_or_filing and outreach_sender_reputation_guard are still inside their measurement windows, so they were not re-proposed. The expired-window skills confirm_before_irreversible_action, dated_opportunity_recency_check, load_time_wiring_probe, rolling_window_submission_gate and verify_before_delivery_claim showed healthy operation in this window with no new failure mapping to them, so they stay as they are. The 8 user-gated cron pauses and the tool failure detail show no other reusable mechanism, and the repeated-handoff-suppression and ideas recurring-failure candidates are objective-loop policy, not a managed skill or connector doc.'
+  needs_review: false
+  review_after: 2026-12-14T10:11:48.782006+00:00
+  reviewed_at: 2026-11-30T10:11:48.782006+00:00
+  run_id: sirun_1901148249ee4827bf197a185f0ffbae
