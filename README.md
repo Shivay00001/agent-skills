@@ -3,7 +3,7 @@
 Every agent skill, repo and link in one place. Synced from `~/workspace/custom-skills/` on 2026-12-11.
 Private repo. Skills are used by Muse (Nerc) for VisionQuantech builds, video/reels, SEO, outreach and docs.
 
-**Totals:** 139 skills · repo library: 62 repos (see `docs/repo-library.md`) · triage notes: `docs/skills-triage-2026-12-11.md`
+**Totals:** 140 skills · repo library: 62 repos (see `docs/repo-library.md`) · triage notes: `docs/skills-triage-2026-12-11.md`
 
 ## How to use
 
@@ -102,10 +102,11 @@ All assets are synced — scripts, references, audio, images, 3D models and temp
 | [programmatic-seo](skills/programmatic-seo/SKILL.md) | When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions "programmatic SEO," "template pages," "page... | [link](https://github.com/aicodedecode/awesome-muse-skills) | MIT |
 | [schema-markup](skills/akii-seo-ai-search-optimizer-schema-markup/SKILL.md) | Fast-path schema generator — produce, audit, and validate JSON-LD structured data for a single page or file in one turn. This is the default for any schema q... | [link](https://github.com/aicodedecode/awesome-muse-skills) | MIT |
 
-## UI/UX & Web Design (14)
+## UI/UX & Web Design (15)
 
 | Skill | What it does | Source | License |
 |---|---|---|---|
+| [astryx](skills/astryx/SKILL.md) | Build React apps, dashboards and landing pages with Meta Astryx, the agent-first design system (90+ components + CLI). Template-first workflow, no-div/tokens-only rules, themes, doctor checks, single-file export. | [link](https://github.com/meta/astryx) | — |
 | [banner-design](skills/banner-design/SKILL.md) | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals.... | [link](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT |
 | [chrome-extension-developer](skills/chrome-extension-developer/SKILL.md) | Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service workers, content scripts, and cross-context communication. | [link](https://github.com/aicodedecode/awesome-muse-skills) | MIT |
 | [design-system](skills/design-system/SKILL.md) | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scal... | [link](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT |
@@ -196,7 +197,7 @@ All assets are synced — scripts, references, audio, images, 3D models and temp
 
 ## Assets — everything synced
 
-- All 139 skills with their scripts, references, templates, audio, images and 3D models are in this repo (2026-12-11 sync, no size-based skipping).
+- All 140 skills with their scripts, references, templates, audio, images and 3D models are in this repo (2026-12-11 sync, no size-based skipping).
 - Largest single file: 38 MB (`directing-stickman-videos` reference video) — under GitHub's 100 MB per-file limit, so nothing needed splitting.
 - Only exclusions: `.git` internals of vendored skill checkouts, `.write-lock` markers, and `.pyc` bytecode (not skill content).
 
