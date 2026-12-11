@@ -1,0 +1,24 @@
+name: local_verify_before_negative_claim
+title: Local verify before negative claim
+description: Runs a live check of the exact domain, URL, or endpoint before ever claiming a site, service, API, or endpoint does not exist.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - sirun_a2999b8108ef40d1a6c1b2c873c63fde
+  - sirun_1472f1e6407741cb9dafac26b0c61ba5
+  - assistant-msg-58b4865c
+  - assistant-msg-cc884577
+  measurement:
+    proxy_metric_id: retired_skill_invocation_count
+    success_criterion: No session references or invokes local_verify_before_negative_claim in 14 days, and negative existence claims follow verify_before_claim_or_filing instead.
+    window_days: 14
+  needs_review: false
+  rationale: 'The merged skill verify_before_claim_or_filing (sirun_a2999b8108ef40d1a6c1b2c873c63fde, review_after 2026-11-15) already preserves this skill in full: its ''Check existence before a negative claim'' section carries the live check of the exact identifier, the three distinct outcomes, the never-collapse rule, the cannot-check rule, and the record-the-check rule, plus the walk-back section. The source skill is still listed active with needs_review true and review_after 2026-10-28, so its consolidation was left incomplete and it still competes in discovery. Retiring it completes that merge without losing any method. The live-claim skill is deliberately kept: its exercise-the-core-function method is not in the merged skill, and merging it must wait until the merged skill leaves its measurement window on 2026-11-15.'
+  review_after: 2026-11-17T08:53:33.649795+00:00
+  reviewed_at: 2026-11-03T08:53:33.649795+00:00
+  run_id: sirun_62068500a2014a578835f8a633404cf3
