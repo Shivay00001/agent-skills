@@ -1,0 +1,19 @@
+name: verify_browser_download
+title: Verify a Browser Download Reached Disk
+description: Confirm a browser-triggered download or export actually reached disk before reporting it as downloaded.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - sirun_792059b54a344b4b9d5c3d6631279801
+  measurement:
+    proxy_metric_id: retired_skill_invocation_count
+    success_criterion: No session references or invokes verify_browser_download in 14 days, and download claims follow verify_before_delivery_claim instead.
+    window_days: 14
+  needs_review: false
+  rationale: 'Retirement half of the consolidation: the on-disk file check method is preserved in full in the merged skill verify_before_delivery_claim (new skill in this batch), so this superseded file leaves active discovery. Its measurement window expired 2026-11-05.'
+  review_after: 2026-11-24T09:22:04.702192+00:00
+  reviewed_at: 2026-11-10T09:22:04.702192+00:00
+  run_id: sirun_8645bd2e79c641668bc52c09eb1b1a97
