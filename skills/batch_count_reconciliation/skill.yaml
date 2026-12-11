@@ -1,0 +1,21 @@
+name: batch_count_reconciliation
+title: Reconcile batch counts before approval
+description: Reconcile every count in a batch, scoreboard, or approval card against its independent source before presenting or acting on it.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-b43b5ddc-4b6d-f41e-7049-8f6155638d05
+  - assistant-msg-eed8a94b-f7f4-73be-fcbe-84436a39bc9b
+  - assistant-msg-fa554a1a-fd99-f695-6ce4-77dfcf4caeb8
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In 14 days, no approval card is presented from batch state that changed after presentation, every post-presentation overwrite produces a DEAD DO NOT TAP invalidation in the same turn, and no unresolved cross-source count discrepancy reaches an approval tap.
+    window_days: 14
+  needs_review: false
+  rationale: 'WHAT keeps failing: on 2026-11-18 a 30-email approval card was presented (assistant-msg-eed8a94b-f7f4-73be-fcbe-84436a39bc9b), then a prep run overwrote batch state and the card had to be killed DEAD with DO NOT TAP in favour of a 25-email fresh batch, with the correction noting Prep run ne state overwrite kar diya (wahi cron race jo kal hua tha) (assistant-msg-b43b5ddc-4b6d-f41e-7049-8f6155638d05), so the race repeated across two days. The prior night batch also failed to generate a fresh batch beyond 5 carry-overs after prepare_batch.py exit 1 (assistant-msg-fa554a1a-fd99-f695-6ce4-77dfcf4caeb8). WHY this change addresses it: batch_count_reconciliation already reconciles counts across sources and keeps batches separate, but it does not cover a concurrent prep writer overwriting state after a card is presented, versioning the state behind a card, or invalidating a stale card. skill_search for batch state overwrite, concurrent writer lock, and stale card invalidation returned only batch_count_reconciliation and outreach_sender_reputation_guard as candidates, and neither covers post-presentation overwrite. Updating batch_count_reconciliation is the right home because its window expired 2026-11-13, while outreach_sender_reputation_guard is inside its window to 2026-11-21 and is not re-proposed. The update preserves every existing instruction and adds a single-writer, version-the-state, and DEAD-card method that blocks a stale card from reaching a tap.'
+  review_after: 2026-12-02T08:44:47.178038+00:00
+  reviewed_at: 2026-11-18T08:44:47.178038+00:00
+  run_id: sirun_6e72654355d64162be708e5611985920
