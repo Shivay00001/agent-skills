@@ -3,7 +3,7 @@
 Every agent skill, repo and link in one place. Synced from `~/workspace/custom-skills/` on 2026-12-11.
 Private repo. Skills are used by Muse (Nerc) for VisionQuantech builds, video/reels, SEO, outreach and docs.
 
-**Totals:** 142 skills · repo library: 62 repos (see `docs/repo-library.md`) · triage notes: `docs/skills-triage-2026-12-11.md`
+**Totals:** 185 skills · repo library: 62 repos (see `docs/repo-library.md`) · triage notes: `docs/skills-triage-2026-12-11.md`
 
 ## How to use
 
@@ -197,9 +197,57 @@ All assets are synced — scripts, references, audio, images, 3D models and temp
 | [zach-3d-films](skills/claude-animation-skills/zach-3d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) entirely in code with three.js, in the style of Zack D. Films-type videos. The same skill as /zach-d-film... | — | — |
 | [zach-d-films](skills/claude-animation-skills/zach-d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with three.js. Procedural cartoon people, pro... | — | — |
 
+## Game Development (43)
+
+| Skill | What it does | Source | License |
+|---|---|---|---|
+| [phaser-arcade-physics](skills/phaser-arcade-physics/SKILL.md) | Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [phaser-core](skills/phaser-core/SKILL.md) | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [pixijs-rendering](skills/pixijs-rendering/SKILL.md) | Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [threejs-gltf-loading](skills/threejs-gltf-loading/SKILL.md) | Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [threejs-materials-lighting](skills/threejs-materials-lighting/SKILL.md) | Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [threejs-scene-setup](skills/threejs-scene-setup/SKILL.md) | Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [ai-behavior-trees-utility-ai](skills/ai-behavior-trees-utility-ai/SKILL.md) | Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [audio-design](skills/audio-design/SKILL.md) | Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [camera-systems](skills/camera-systems/SKILL.md) | Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [create-game-assets](skills/create-game-assets/SKILL.md) | Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [dialogue-systems](skills/dialogue-systems/SKILL.md) | Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [game-ai](skills/game-ai/SKILL.md) | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [game-feel](skills/game-feel/SKILL.md) | Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [game-ui-ux](skills/game-ui-ux/SKILL.md) | Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [input-systems](skills/input-systems/SKILL.md) | Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [level-design](skills/level-design/SKILL.md) | Engine-neutral level design with Godot checks: player metrics from the real controller, key and | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [performance-optimization](skills/performance-optimization/SKILL.md) | Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [physics-tuning](skills/physics-tuning/SKILL.md) | Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [procedural-gen](skills/procedural-gen/SKILL.md) | Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [save-systems](skills/save-systems/SKILL.md) | Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [shader-programming](skills/shader-programming/SKILL.md) | Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [game-docs](skills/game-docs/SKILL.md) | Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [game-jam](skills/game-jam/SKILL.md) | Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [itch-publish](skills/itch-publish/SKILL.md) | Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [prototype-fast](skills/prototype-fast/SKILL.md) | Builds a throwaway playable prototype in about an hour to answer one question, usually "is this | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [steam-publish](skills/steam-publish/SKILL.md) | Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-2d-movement](skills/godot-2d-movement/SKILL.md) | Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-3d-essentials](skills/godot-3d-essentials/SKILL.md) | Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-animation](skills/godot-animation/SKILL.md) | Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-audio](skills/godot-audio/SKILL.md) | Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-csharp](skills/godot-csharp/SKILL.md) | C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-export](skills/godot-export/SKILL.md) | Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-gdscript](skills/godot-gdscript/SKILL.md) | GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-gdscript-headless-testing](skills/godot-gdscript-headless-testing/SKILL.md) | Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-multiplayer](skills/godot-multiplayer/SKILL.md) | Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-nodes-scenes](skills/godot-nodes-scenes/SKILL.md) | Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-physics](skills/godot-physics/SKILL.md) | Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-resources](skills/godot-resources/SKILL.md) | Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-shaders](skills/godot-shaders/SKILL.md) | Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-signals-groups](skills/godot-signals-groups/SKILL.md) | Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-tilemap](skills/godot-tilemap/SKILL.md) | Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [godot-ui-control](skills/godot-ui-control/SKILL.md) | Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+| [gamedev-router](skills/gamedev-router/SKILL.md) | Routes any game-development request to the right skills: detects the engine (Godot, Unity, | [link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 |
+
 ## Assets — everything synced
 
-- All 142 skills with their scripts, references, templates, audio, images and 3D models are in this repo (2026-12-11 sync, no size-based skipping).
+- All 185 skills with their scripts, references, templates, audio, images and 3D models are in this repo (2026-12-11 sync, no size-based skipping).
 - Largest single file: 38 MB (`directing-stickman-videos` reference video) — under GitHub's 100 MB per-file limit, so nothing needed splitting.
 - Only exclusions: `.git` internals of vendored skill checkouts, `.write-lock` markers, and `.pyc` bytecode (not skill content).
 
