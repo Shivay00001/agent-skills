@@ -1,0 +1,23 @@
+name: local_identity_check_before_filing
+title: Local identity check before filing
+description: Opens any identity-bearing document and verifies the identity fields inside match the user before attaching, uploading, or submitting it on their behalf.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - sirun_a2999b8108ef40d1a6c1b2c873c63fde
+  - sirun_1472f1e6407741cb9dafac26b0c61ba5
+  - assistant-msg-98bf33ed
+  measurement:
+    proxy_metric_id: retired_skill_invocation_count
+    success_criterion: No session references or invokes local_identity_check_before_filing in 14 days, and identity filings follow verify_before_claim_or_filing instead.
+    window_days: 14
+  needs_review: false
+  rationale: 'The merged skill verify_before_claim_or_filing (sirun_a2999b8108ef40d1a6c1b2c873c63fde) already preserves this skill in full: its ''Check identity fields before filing'' section carries opening the document, reading name, role, email, phone and employment and education history, comparing against known identity, never trusting the filename, stopping and quarantining on a mismatch, and repeating the check after a rebuild. The source skill is still listed active with needs_review true and review_after 2026-10-28, so its consolidation was left incomplete and it still competes in discovery. Retiring it completes that merge without losing any method, and together with the companion retirement it takes the active learned count from 11 to 9, below the consolidation threshold.'
+  review_after: 2026-11-17T08:53:33.649795+00:00
+  reviewed_at: 2026-11-03T08:53:33.649795+00:00
+  run_id: sirun_62068500a2014a578835f8a633404cf3
