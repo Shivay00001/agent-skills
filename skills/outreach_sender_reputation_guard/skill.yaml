@@ -1,0 +1,21 @@
+name: outreach_sender_reputation_guard
+title: Outreach Sender Reputation Guard
+description: Classify every send outcome in a bulk outreach batch, check the dated batch file and approval before the first send, pause on spam or rate-limit signals, and keep throttles from corrupting the lead pipeline.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-bf713f98-035b-6041-4b6f-cb842a511b36
+  - assistant-msg-2fbfed10-420e-e1de-113f-785099a09d63
+  - msg-13d832e0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In 14 days no batch script aborts on a client side send timeout, every timed out send is resolved by a Sent mailbox check before any retry, and no duplicate send follows a timeout.
+    window_days: 14
+  needs_review: false
+  rationale: 'WHAT keeps failing: on Day 59 the bulk send hit client side timeouts (300s) where the sends had actually completed server side, with 2 of 25 Sent verified only after a manual Sent check (assistant-msg-bf713f98-035b-6041-4b6f-cb842a511b36, assistant-msg-2fbfed10-420e-e1de-113f-785099a09d63), and the send script''s TimeoutExpired path left the batch aborted with rows unaccounted. The managed send-path skill outreach_sender_reputation_guard only gates the opposite dispatch state, a timeout while approval is still pending where the send was never dispatched (msg-13d832e0), so a post-approval timeout has no handling rule: it is not a provider response to classify, yet nothing says to catch it per send or to Sent-check before retry. WHY this change addresses it: the update adds the unknown-outcome rule, the per-send catch, and the Sent-check-before-retry requirement to that skill at its inventory revision, which prevents both the batch abort and a duplicate send after a silent success. Consolidation was reviewed across the 10 active learned skills and no merge is proposed: the verify family, batch counting, rolling windows, user gated work and this send path cover distinct claim classes, prior merges already retired the true overlaps, and the window shows healthy verify-before-claim and Sent-check patterns with no new confusion between them. Rejected leads: the blog index append gap (third occurrence) is a single site specific step with no managed skill home and no clean proxy, the nightly clone driver death is cron supervision rather than a reusable method, the suppressed handoff counts are objective cadence policy outside skill scope, and the 120 terminal failures are transient runtime and browser owner errors with no reusable mechanism. No skill inside its measurement window was re-proposed.'
+  review_after: 2026-12-07T08:42:14.509831+00:00
+  reviewed_at: 2026-11-23T08:42:14.509831+00:00
+  run_id: sirun_0e1cd9cc092e4769aa2c55fe77848602
