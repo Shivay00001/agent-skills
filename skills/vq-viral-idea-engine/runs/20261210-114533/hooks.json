@@ -1,0 +1,155 @@
+{
+  "patterns": [
+    {
+      "name": "Numbered Listicle",
+      "anchors": [
+        "33",
+        "3 Ways",
+        "5 mins"
+      ],
+      "format": "listicle with numbers or time",
+      "example": "33 Life-Changing Ways to Use Claude in 2027"
+    },
+    {
+      "name": "Challenge/Experiment",
+      "anchors": [
+        "I Tested",
+        "We Challenged",
+        "How The #1"
+      ],
+      "format": "personal test or challenge",
+      "example": "I Tested The Viral Github Repo That Reverse Engineers Anything"
+    },
+    {
+      "name": "Breaking News Hook",
+      "anchors": [
+        "just resigned",
+        "just released",
+        "ANOTHER ...? (Not ...)"
+      ],
+      "format": "news‑style announcement",
+      "example": "Jensen Huang just resigned as CEO of Nvidia"
+    },
+    {
+      "name": "How‑To Guide with Year/Superlative",
+      "anchors": [
+        "How to",
+        "Ultimate Beginner’s Guide",
+        "world's shortest"
+      ],
+      "format": "tutorial with year or brevity claim",
+      "example": "How to Build & Sell AI Agents in 2026: Ultimate Beginner’s Guide"
+    },
+    {
+      "name": "Rhetorical Statement",
+      "anchors": [
+        "Why ... Doesn't Matter",
+        "is just like any other"
+      ],
+      "format": "statement that challenges a belief",
+      "example": "Why Saturation Doesn't Matter"
+    }
+  ],
+  "adapted": [
+    {
+      "rank": 1,
+      "source_title": "ANOTHER Flying Car? (Not Tesla / Not AI)",
+      "outlier": 127.3,
+      "format": "short",
+      "adapted_title": "ANOTHER AI Agent? (Not ChatGPT / Not Costly)",
+      "angle": "Spark curiosity by comparing a new AI agent to familiar tech, showing Indian SMBs it can be affordable and practical."
+    },
+    {
+      "rank": 2,
+      "source_title": "33 Life-Changing Ways to Use Claude in 2027",
+      "outlier": 13.2,
+      "format": "long",
+      "adapted_title": "33 Game-Changing Ways Indian SMBs Can Use AI Agents in 2027",
+      "angle": "A numbered list showing concrete AI agent uses—appointment reminders, inventory alerts, etc.—for Indian small businesses."
+    },
+    {
+      "rank": 3,
+      "source_title": "I Tested The Viral Github Repo That Reverse Engineers Anything",
+      "outlier": 12.4,
+      "format": "long",
+      "adapted_title": "I Tested The Viral AI Tool That Automates Missed Calls for Indian Shops",
+      "angle": "Personal experiment proving an AI tool can capture and follow‑up missed calls, a pain point for local retailers."
+    },
+    {
+      "rank": 4,
+      "source_title": "We Challenged 10 Engineers to Fix India’s Government Websites",
+      "outlier": 11.1,
+      "format": "long",
+      "adapted_title": "We Challenged 5 SMB Owners to Cut No‑Shows with AI Agents",
+      "angle": "A challenge format where owners try an AI scheduling bot, highlighting reduced no‑show rates for Indian services."
+    },
+    {
+      "rank": 5,
+      "source_title": "How to Build & Sell AI Agents in 2026: Ultimate Beginner’s Guide",
+      "outlier": 8.8,
+      "format": "short",
+      "adapted_title": "How to Build & Deploy AI Agents for Indian SMBs in 2026: Beginner's Guide",
+      "angle": "Step‑by‑step short guide tailored to Indian entrepreneurs wanting to launch their own AI assistants."
+    },
+    {
+      "rank": 6,
+      "source_title": "Jensen Huang just resigned as CEO of Nvidia",
+      "outlier": 7.9,
+      "format": "short",
+      "adapted_title": "Top AI Platform just cut prices for Indian SMBs",
+      "angle": "Breaking‑news style hook announcing a major price drop, urging Indian businesses to adopt AI now."
+    },
+    {
+      "rank": 7,
+      "source_title": "How The #1 AI Engineer in The World Actually Uses AI",
+      "outlier": 6.7,
+      "format": "long",
+      "adapted_title": "How The #1 Indian SMB Owner Actually Uses AI Agents",
+      "angle": "Insider reveal of a successful Indian shopkeeper’s daily AI workflow to inspire peers."
+    },
+    {
+      "rank": 8,
+      "source_title": "ClawdBot is INSANE. Here’s 3 Ways to Make Money With It",
+      "outlier": 5.4,
+      "format": "long",
+      "adapted_title": "AI Agent is INSANE. Here’s 3 Ways Indian Shops Can Boost Sales",
+      "angle": "Hype‑driven list showing revenue‑boosting AI tricks for local Indian retailers."
+    },
+    {
+      "rank": 9,
+      "source_title": "Why Saturation Doesn't Matter",
+      "outlier": 5.1,
+      "format": "short",
+      "adapted_title": "Why AI Agent Saturation Doesn't Matter for Indian SMBs",
+      "angle": "Counters fear of market crowding, reassuring Indian businesses that niche AI tools still add value."
+    },
+    {
+      "rank": 10,
+      "source_title": "AI automation is just like any other business",
+      "outlier": 4.8,
+      "format": "short",
+      "adapted_title": "AI Automation is Just Like Any Other Indian Business Tool",
+      "angle": "Analogy that frames AI as a familiar utility, easing adoption for traditional Indian merchants."
+    },
+    {
+      "rank": 11,
+      "source_title": "Anthropic just released Claude Fable 5.2",
+      "outlier": 4.7,
+      "format": "short",
+      "adapted_title": "A Big AI Release Just Dropped — What It Means for Indian SMBs",
+      "angle": "News-style short explaining a real new AI release in plain terms and what Indian SMB owners should do about it — no invented product launch."
+    },
+    {
+      "rank": 12,
+      "source_title": "THE world's shortest Claude Code course (5 mins)",
+      "outlier": 4.4,
+      "format": "long",
+      "adapted_title": "THE shortest AI Agent setup guide for Indian SMBs (5 mins)",
+      "angle": "Ultra‑brief tutorial promising a complete setup in five minutes, perfect for busy Indian entrepreneurs."
+    }
+  ],
+  "_meta": {
+    "model": "openai/gpt-oss-120b",
+    "source_report": "/home/hatch/workspace/custom-skills/vq-viral-idea-engine/scripts/../runs/20261210-114533/report.json"
+  }
+}

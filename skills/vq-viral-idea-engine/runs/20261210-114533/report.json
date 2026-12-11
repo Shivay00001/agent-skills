@@ -1,0 +1,671 @@
+{
+  "generated_utc": "2026-12-10T11:45:41.395528+00:00",
+  "niche": "AI agents / AI tools for Indian SMBs (VisionQuantech)",
+  "method": "outlier = views / channel median views (same format); Shorts and long-form scored separately; never raw views",
+  "per_channel_per_format": 40,
+  "creators_scanned": [
+    {
+      "handle": "@nicksaraev",
+      "name": "Nick Saraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "videos_scanned": 59,
+      "long": 40,
+      "short": 19
+    },
+    {
+      "handle": "@varunmayya",
+      "name": "Varun Mayya",
+      "channel_id": "UCsQoiOrh7jzKmE8NBofhTnQ",
+      "videos_scanned": 80,
+      "long": 40,
+      "short": 40
+    },
+    {
+      "handle": "@mreflow",
+      "name": "Matt Wolfe",
+      "channel_id": "UChpleBmo18P08aKCIgti38g",
+      "videos_scanned": 80,
+      "long": 40,
+      "short": 40
+    },
+    {
+      "handle": "@liamottley",
+      "name": "Liam Ottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "videos_scanned": 41,
+      "long": 40,
+      "short": 1
+    }
+  ],
+  "creators_dropped": [],
+  "videos_scanned_total": 260,
+  "vidiq_credits_used_estimate": 40,
+  "top12": [
+    {
+      "channel": "Matt Wolfe",
+      "channel_handle": "mreflow",
+      "channel_id": "UChpleBmo18P08aKCIgti38g",
+      "format": "short",
+      "video_id": "gC18kqOcCEI",
+      "title": "ANOTHER Flying Car? (Not Tesla / Not AI)",
+      "url": "https://www.youtube.com/watch?v=gC18kqOcCEI",
+      "views": 2312498,
+      "published_at": "2026-10-26T20:19:13Z",
+      "duration": "PT1M3S",
+      "median_views_same_format": 18170.5,
+      "outlier": 127.26661346688313,
+      "vidiq_breakout": 94.64,
+      "vph": 2229.84,
+      "likes": 67662,
+      "comments": 5561,
+      "hooks": {
+        "numbers": [],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "long",
+      "video_id": "KDyPHt4lW60",
+      "title": "33 Life-Changing Ways to Use Claude in 2027",
+      "url": "https://www.youtube.com/watch?v=KDyPHt4lW60",
+      "views": 1975129,
+      "published_at": "2026-11-02T22:16:58Z",
+      "duration": "PT14M26S",
+      "median_views_same_format": 149914.0,
+      "outlier": 13.175080379417533,
+      "vidiq_breakout": 16.64,
+      "vph": 557.84,
+      "likes": 41409,
+      "comments": 805,
+      "hooks": {
+        "numbers": [
+          "33 ",
+          "2027"
+        ],
+        "anchors": [
+          "in 2027"
+        ],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "long",
+      "video_id": "dAzs_rU6080",
+      "title": "I Tested The Viral Github Repo That Reverse Engineers Anything",
+      "url": "https://www.youtube.com/watch?v=dAzs_rU6080",
+      "views": 1860994,
+      "published_at": "2026-10-10T21:33:04Z",
+      "duration": "PT10M47S",
+      "median_views_same_format": 149914.0,
+      "outlier": 12.413743879824432,
+      "vidiq_breakout": 19.18,
+      "vph": 60,
+      "likes": 22840,
+      "comments": 1041,
+      "hooks": {
+        "numbers": [],
+        "anchors": [],
+        "formats": [
+          "i-built/tested"
+        ]
+      }
+    },
+    {
+      "channel": "Varun Mayya",
+      "channel_handle": "varunmayya",
+      "channel_id": "UCsQoiOrh7jzKmE8NBofhTnQ",
+      "format": "long",
+      "video_id": "okJqVvkQTQ8",
+      "title": "We Challenged 10 Engineers to Fix India\u2019s Government Websites",
+      "url": "https://www.youtube.com/watch?v=okJqVvkQTQ8",
+      "views": 1523419,
+      "published_at": "2026-10-09T05:39:51Z",
+      "duration": "PT46M",
+      "median_views_same_format": 137604.0,
+      "outlier": 11.07103717915177,
+      "vidiq_breakout": 8.99,
+      "vph": 79.67,
+      "likes": 18239,
+      "comments": 1234,
+      "hooks": {
+        "numbers": [
+          "10 "
+        ],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Liam Ottley",
+      "channel_handle": "liamottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "format": "long",
+      "video_id": "AYQtRqW1xX4",
+      "title": "How to Build & Sell AI Agents in 2026: Ultimate Beginner\u2019s Guide",
+      "url": "https://www.youtube.com/watch?v=AYQtRqW1xX4",
+      "views": 358759,
+      "published_at": "2026-03-22T07:54:17Z",
+      "duration": "PT3H5M4S",
+      "median_views_same_format": 40883.5,
+      "outlier": 8.775153790649039,
+      "vidiq_breakout": 7.78,
+      "vph": 29.52,
+      "likes": 7646,
+      "comments": 227,
+      "hooks": {
+        "numbers": [
+          "2026"
+        ],
+        "anchors": [
+          "how to",
+          "ultimate",
+          "beginner",
+          "in 2026"
+        ],
+        "formats": [
+          "course/guide"
+        ]
+      }
+    },
+    {
+      "channel": "Varun Mayya",
+      "channel_handle": "varunmayya",
+      "channel_id": "UCsQoiOrh7jzKmE8NBofhTnQ",
+      "format": "short",
+      "video_id": "dmSAVk8vwTw",
+      "title": "Jensen Huang just resigned as CEO of Nvidia",
+      "url": "https://www.youtube.com/watch?v=dmSAVk8vwTw",
+      "views": 967623,
+      "published_at": "2026-11-12T16:40:39Z",
+      "duration": "PT1M18S",
+      "median_views_same_format": 122258.5,
+      "outlier": 7.914566267376093,
+      "vidiq_breakout": 10.249986575273509,
+      "vph": 2.2448979591836733,
+      "likes": 20346,
+      "comments": 624,
+      "hooks": {
+        "numbers": [],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "long",
+      "video_id": "3wCkFtIz88g",
+      "title": "How The #1 AI Engineer in The World Actually Uses AI",
+      "url": "https://www.youtube.com/watch?v=3wCkFtIz88g",
+      "views": 997211,
+      "published_at": "2026-11-05T14:00:01Z",
+      "duration": "PT5M23S",
+      "median_views_same_format": 149914.0,
+      "outlier": 6.651887081926971,
+      "vidiq_breakout": 7.44,
+      "vph": 299.25,
+      "likes": 13685,
+      "comments": 412,
+      "hooks": {
+        "numbers": [
+          "1 "
+        ],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Liam Ottley",
+      "channel_handle": "liamottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "format": "long",
+      "video_id": "XC5oeZnMvcg",
+      "title": "ClawdBot is INSANE. Here\u2019s 3 Ways to Make Money With It",
+      "url": "https://www.youtube.com/watch?v=XC5oeZnMvcg",
+      "views": 219448,
+      "published_at": "2026-01-28T01:59:57Z",
+      "duration": "PT36M49S",
+      "median_views_same_format": 40883.5,
+      "outlier": 5.367642202844668,
+      "vidiq_breakout": 2.54,
+      "vph": 0.29,
+      "likes": 4678,
+      "comments": 436,
+      "hooks": {
+        "numbers": [
+          "3 "
+        ],
+        "anchors": [
+          "insane"
+        ],
+        "formats": [
+          "listicle",
+          "money angle"
+        ]
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "short",
+      "video_id": "aIflIQMacV4",
+      "title": "Why Saturation Doesn't Matter",
+      "url": "https://www.youtube.com/watch?v=aIflIQMacV4",
+      "views": 55714,
+      "published_at": "2025-07-25T21:02:28Z",
+      "duration": "PT14S",
+      "median_views_same_format": 10851,
+      "outlier": 5.134457653672473,
+      "vidiq_breakout": 4.54,
+      "vph": 4.77,
+      "likes": 957,
+      "comments": 16,
+      "hooks": {
+        "numbers": [],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "short",
+      "video_id": "On_DVAjnkRY",
+      "title": "AI automation is just like any other business",
+      "url": "https://www.youtube.com/watch?v=On_DVAjnkRY",
+      "views": 52063,
+      "published_at": "2025-04-27T06:30:47Z",
+      "duration": "PT51S",
+      "median_views_same_format": 10851,
+      "outlier": 4.797990968574325,
+      "vidiq_breakout": 5.34,
+      "vph": 3.67,
+      "likes": 2036,
+      "comments": 14,
+      "hooks": {
+        "numbers": [],
+        "anchors": [
+          "automation"
+        ],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Varun Mayya",
+      "channel_handle": "varunmayya",
+      "channel_id": "UCsQoiOrh7jzKmE8NBofhTnQ",
+      "format": "short",
+      "video_id": "vzO_Tc9AQ10",
+      "title": "Anthropic just released Claude Fable 5.2",
+      "url": "https://www.youtube.com/watch?v=vzO_Tc9AQ10",
+      "views": 573785,
+      "published_at": "2026-11-10T12:39:30Z",
+      "duration": "PT1M30S",
+      "median_views_same_format": 122258.5,
+      "outlier": 4.693211514945791,
+      "vidiq_breakout": 6.072446868883956,
+      "vph": 16.197183098591548,
+      "likes": 14839,
+      "comments": 211,
+      "hooks": {
+        "numbers": [
+          "5.2"
+        ],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "long",
+      "video_id": "8c6JZ18W0Bo",
+      "title": "THE world's shortest Claude Code course (5 mins)",
+      "url": "https://www.youtube.com/watch?v=8c6JZ18W0Bo",
+      "views": 664881,
+      "published_at": "2026-11-01T21:43:00Z",
+      "duration": "PT4M50S",
+      "median_views_same_format": 149914.0,
+      "outlier": 4.435082780794322,
+      "vidiq_breakout": 5.59,
+      "vph": 287.3,
+      "likes": 15730,
+      "comments": 244,
+      "hooks": {
+        "numbers": [
+          "5 "
+        ],
+        "anchors": [],
+        "formats": [
+          "course/guide"
+        ]
+      }
+    }
+  ],
+  "top_long": [
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "long",
+      "video_id": "KDyPHt4lW60",
+      "title": "33 Life-Changing Ways to Use Claude in 2027",
+      "url": "https://www.youtube.com/watch?v=KDyPHt4lW60",
+      "views": 1975129,
+      "published_at": "2026-11-02T22:16:58Z",
+      "duration": "PT14M26S",
+      "median_views_same_format": 149914.0,
+      "outlier": 13.175080379417533,
+      "vidiq_breakout": 16.64,
+      "vph": 557.84,
+      "likes": 41409,
+      "comments": 805,
+      "hooks": {
+        "numbers": [
+          "33 ",
+          "2027"
+        ],
+        "anchors": [
+          "in 2027"
+        ],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "long",
+      "video_id": "dAzs_rU6080",
+      "title": "I Tested The Viral Github Repo That Reverse Engineers Anything",
+      "url": "https://www.youtube.com/watch?v=dAzs_rU6080",
+      "views": 1860994,
+      "published_at": "2026-10-10T21:33:04Z",
+      "duration": "PT10M47S",
+      "median_views_same_format": 149914.0,
+      "outlier": 12.413743879824432,
+      "vidiq_breakout": 19.18,
+      "vph": 60,
+      "likes": 22840,
+      "comments": 1041,
+      "hooks": {
+        "numbers": [],
+        "anchors": [],
+        "formats": [
+          "i-built/tested"
+        ]
+      }
+    },
+    {
+      "channel": "Varun Mayya",
+      "channel_handle": "varunmayya",
+      "channel_id": "UCsQoiOrh7jzKmE8NBofhTnQ",
+      "format": "long",
+      "video_id": "okJqVvkQTQ8",
+      "title": "We Challenged 10 Engineers to Fix India\u2019s Government Websites",
+      "url": "https://www.youtube.com/watch?v=okJqVvkQTQ8",
+      "views": 1523419,
+      "published_at": "2026-10-09T05:39:51Z",
+      "duration": "PT46M",
+      "median_views_same_format": 137604.0,
+      "outlier": 11.07103717915177,
+      "vidiq_breakout": 8.99,
+      "vph": 79.67,
+      "likes": 18239,
+      "comments": 1234,
+      "hooks": {
+        "numbers": [
+          "10 "
+        ],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Liam Ottley",
+      "channel_handle": "liamottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "format": "long",
+      "video_id": "AYQtRqW1xX4",
+      "title": "How to Build & Sell AI Agents in 2026: Ultimate Beginner\u2019s Guide",
+      "url": "https://www.youtube.com/watch?v=AYQtRqW1xX4",
+      "views": 358759,
+      "published_at": "2026-03-22T07:54:17Z",
+      "duration": "PT3H5M4S",
+      "median_views_same_format": 40883.5,
+      "outlier": 8.775153790649039,
+      "vidiq_breakout": 7.78,
+      "vph": 29.52,
+      "likes": 7646,
+      "comments": 227,
+      "hooks": {
+        "numbers": [
+          "2026"
+        ],
+        "anchors": [
+          "how to",
+          "ultimate",
+          "beginner",
+          "in 2026"
+        ],
+        "formats": [
+          "course/guide"
+        ]
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "long",
+      "video_id": "3wCkFtIz88g",
+      "title": "How The #1 AI Engineer in The World Actually Uses AI",
+      "url": "https://www.youtube.com/watch?v=3wCkFtIz88g",
+      "views": 997211,
+      "published_at": "2026-11-05T14:00:01Z",
+      "duration": "PT5M23S",
+      "median_views_same_format": 149914.0,
+      "outlier": 6.651887081926971,
+      "vidiq_breakout": 7.44,
+      "vph": 299.25,
+      "likes": 13685,
+      "comments": 412,
+      "hooks": {
+        "numbers": [
+          "1 "
+        ],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Liam Ottley",
+      "channel_handle": "liamottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "format": "long",
+      "video_id": "XC5oeZnMvcg",
+      "title": "ClawdBot is INSANE. Here\u2019s 3 Ways to Make Money With It",
+      "url": "https://www.youtube.com/watch?v=XC5oeZnMvcg",
+      "views": 219448,
+      "published_at": "2026-01-28T01:59:57Z",
+      "duration": "PT36M49S",
+      "median_views_same_format": 40883.5,
+      "outlier": 5.367642202844668,
+      "vidiq_breakout": 2.54,
+      "vph": 0.29,
+      "likes": 4678,
+      "comments": 436,
+      "hooks": {
+        "numbers": [
+          "3 "
+        ],
+        "anchors": [
+          "insane"
+        ],
+        "formats": [
+          "listicle",
+          "money angle"
+        ]
+      }
+    }
+  ],
+  "top_short": [
+    {
+      "channel": "Matt Wolfe",
+      "channel_handle": "mreflow",
+      "channel_id": "UChpleBmo18P08aKCIgti38g",
+      "format": "short",
+      "video_id": "gC18kqOcCEI",
+      "title": "ANOTHER Flying Car? (Not Tesla / Not AI)",
+      "url": "https://www.youtube.com/watch?v=gC18kqOcCEI",
+      "views": 2312498,
+      "published_at": "2026-10-26T20:19:13Z",
+      "duration": "PT1M3S",
+      "median_views_same_format": 18170.5,
+      "outlier": 127.26661346688313,
+      "vidiq_breakout": 94.64,
+      "vph": 2229.84,
+      "likes": 67662,
+      "comments": 5561,
+      "hooks": {
+        "numbers": [],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Varun Mayya",
+      "channel_handle": "varunmayya",
+      "channel_id": "UCsQoiOrh7jzKmE8NBofhTnQ",
+      "format": "short",
+      "video_id": "dmSAVk8vwTw",
+      "title": "Jensen Huang just resigned as CEO of Nvidia",
+      "url": "https://www.youtube.com/watch?v=dmSAVk8vwTw",
+      "views": 967623,
+      "published_at": "2026-11-12T16:40:39Z",
+      "duration": "PT1M18S",
+      "median_views_same_format": 122258.5,
+      "outlier": 7.914566267376093,
+      "vidiq_breakout": 10.249986575273509,
+      "vph": 2.2448979591836733,
+      "likes": 20346,
+      "comments": 624,
+      "hooks": {
+        "numbers": [],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "short",
+      "video_id": "aIflIQMacV4",
+      "title": "Why Saturation Doesn't Matter",
+      "url": "https://www.youtube.com/watch?v=aIflIQMacV4",
+      "views": 55714,
+      "published_at": "2025-07-25T21:02:28Z",
+      "duration": "PT14S",
+      "median_views_same_format": 10851,
+      "outlier": 5.134457653672473,
+      "vidiq_breakout": 4.54,
+      "vph": 4.77,
+      "likes": 957,
+      "comments": 16,
+      "hooks": {
+        "numbers": [],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Nick Saraev",
+      "channel_handle": "nicksaraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "format": "short",
+      "video_id": "On_DVAjnkRY",
+      "title": "AI automation is just like any other business",
+      "url": "https://www.youtube.com/watch?v=On_DVAjnkRY",
+      "views": 52063,
+      "published_at": "2025-04-27T06:30:47Z",
+      "duration": "PT51S",
+      "median_views_same_format": 10851,
+      "outlier": 4.797990968574325,
+      "vidiq_breakout": 5.34,
+      "vph": 3.67,
+      "likes": 2036,
+      "comments": 14,
+      "hooks": {
+        "numbers": [],
+        "anchors": [
+          "automation"
+        ],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Varun Mayya",
+      "channel_handle": "varunmayya",
+      "channel_id": "UCsQoiOrh7jzKmE8NBofhTnQ",
+      "format": "short",
+      "video_id": "vzO_Tc9AQ10",
+      "title": "Anthropic just released Claude Fable 5.2",
+      "url": "https://www.youtube.com/watch?v=vzO_Tc9AQ10",
+      "views": 573785,
+      "published_at": "2026-11-10T12:39:30Z",
+      "duration": "PT1M30S",
+      "median_views_same_format": 122258.5,
+      "outlier": 4.693211514945791,
+      "vidiq_breakout": 6.072446868883956,
+      "vph": 16.197183098591548,
+      "likes": 14839,
+      "comments": 211,
+      "hooks": {
+        "numbers": [
+          "5.2"
+        ],
+        "anchors": [],
+        "formats": []
+      }
+    },
+    {
+      "channel": "Varun Mayya",
+      "channel_handle": "varunmayya",
+      "channel_id": "UCsQoiOrh7jzKmE8NBofhTnQ",
+      "format": "short",
+      "video_id": "1dJdxilwbb4",
+      "title": "I Challenged a Security Guard and an Engineer to Vibe Code",
+      "url": "https://www.youtube.com/watch?v=1dJdxilwbb4",
+      "views": 491804,
+      "published_at": "2026-10-13T15:43:21Z",
+      "duration": "PT2M17S",
+      "median_views_same_format": 122258.5,
+      "outlier": 4.022656911380395,
+      "vidiq_breakout": 3.548626892167942,
+      "vph": 108.05609492988134,
+      "likes": 13662,
+      "comments": 344,
+      "hooks": {
+        "numbers": [],
+        "anchors": [],
+        "formats": []
+      }
+    }
+  ],
+  "groq_hook_pass": {
+    "ok": true,
+    "error": ""
+  }
+}

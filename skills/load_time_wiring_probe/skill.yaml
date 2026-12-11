@@ -1,0 +1,20 @@
+name: load_time_wiring_probe
+title: Load Time Wiring Probe
+description: Probe a web page load time wiring and real browser load before claiming tests pass or a build works.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-30d8334f
+  - message:assistant-msg-e2e9b9d1
+  measurement:
+    proxy_metric_id: load_time_defect_after_sim_pass_count
+    success_criterion: Zero builds announced as passing in 14 days where a load time crash is found after the announcement, and every build claim in the window cites a wiring probe result and a real browser load or labels the check static only with NEEDS-FIX.
+    window_days: 14
+  needs_review: false
+  rationale: 'Two load time crashes in the window passed simulation first: the voice demo form.name crash (message:assistant-msg-30d8334f) and 4 helper-order defects in the completion run (message:assistant-msg-e2e9b9d1). skill_search found no skill teaching the id, definition order and form property checks, and app_creation plus verify_before_delivery_claim cover a browser exercise after build but not this static pre claim gate or the static only NEEDS-FIX rule. The new skill makes a passing claim require both the wiring probe and a real browser load.'
+  review_after: 2026-11-28T08:42:16.676507+00:00
+  reviewed_at: 2026-11-14T08:42:16.676507+00:00
+  run_id: sirun_4842a04e4c164497989b81d2997be10e

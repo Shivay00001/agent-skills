@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "analyticsToken": "eyJhbGciOiJIUzI1NiJ9.eyJtaWQiOiI2MzZkYmE2YmVmZTIzMTQ2OWJiNWZkNWYiLCJpc3MiOiJhcGktbWNwIiwiYXVkIjoidmlkaXEtaW5nZXN0aW9uLXdpZGdldCIsInN1YiI6IjBjMjZkYWNiLTUzYzYtNDMzYS04MDcwLWVmOGZhNjk2NjkwOCIsImlhdCI6MTc5NjkwMzE0MiwiZXhwIjoxNzk3NTA3OTQyfQ.U4ggibxt5C_oWI0QxVF10UXnqHyr8xPTReVD1G08HRQ",
+    "widgetData": {
+      "channelId": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "channelThumbnail": "https://yt3.ggpht.com/81YBrChz5qTRqj6J2rrzqJgD4y_n3SMkfVdQX66X7EhpfVwDh-xUJBEG5GaneiO5Bpr_km96VQ=s800-c-k-c0x00ffffff-no-rj",
+      "channelTitle": "Liam Ottley",
+      "popular": false,
+      "videoFormat": "short",
+      "videos": [
+        {
+          "breakoutScore": 3.2480492398762277,
+          "commentCount": 48,
+          "duration": "PT40S",
+          "likeCount": 5376,
+          "publishedAt": "2023-09-25T03:45:07Z",
+          "thumbnail": "https://i.ytimg.com/vi/TmxBWCOUWVc/maxresdefault.jpg",
+          "title": "ALEX HORMOZI on How To Make A Fortune With AI",
+          "videoId": "TmxBWCOUWVc",
+          "viewCount": 96571,
+          "vph": 2.729014671690852
+        }
+      ]
+    }
+  },
+  "content": [],
+  "structuredContent": {
+    "_credits": {
+      "used": 5
+    },
+    "channelId": "UCui4jxDaMb53Gdh-AZUTPAg",
+    "channelThumbnail": "https://yt3.ggpht.com/81YBrChz5qTRqj6J2rrzqJgD4y_n3SMkfVdQX66X7EhpfVwDh-xUJBEG5GaneiO5Bpr_km96VQ=s800-c-k-c0x00ffffff-no-rj",
+    "channelTitle": "Liam Ottley",
+    "popular": false,
+    "videoFormat": "short",
+    "videos": [
+      {
+        "breakoutScore": 3.2480492398762277,
+        "commentCount": 48,
+        "duration": "PT40S",
+        "likeCount": 5376,
+        "publishedAt": "2023-09-25T03:45:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/TmxBWCOUWVc/maxresdefault.jpg",
+        "title": "ALEX HORMOZI on How To Make A Fortune With AI",
+        "videoId": "TmxBWCOUWVc",
+        "viewCount": 96571,
+        "vph": 2.729014671690852
+      }
+    ]
+  }
+}
