@@ -3,7 +3,7 @@
 Every agent skill, repo and link in one place. Synced from `~/workspace/custom-skills/` on 2026-12-11.
 Private repo. Skills are used by Muse (Nerc) for VisionQuantech builds, video/reels, SEO, outreach and docs.
 
-**Totals:** 140 skills · repo library: 62 repos (see `docs/repo-library.md`) · triage notes: `docs/skills-triage-2026-12-11.md`
+**Totals:** 141 skills · repo library: 62 repos (see `docs/repo-library.md`) · triage notes: `docs/skills-triage-2026-12-11.md`
 
 ## How to use
 
@@ -122,10 +122,11 @@ All assets are synced — scripts, references, audio, images, 3D models and temp
 | [ui-ux-pro-max](skills/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages,... | [link](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT |
 | [webapp-testing](skills/webapp-testing/SKILL.md) | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing... | [link](https://github.com/anthropics/skills) | Apache-2.0 |
 
-## Video & Motion (68)
+## Video & Motion (69)
 
 | Skill | What it does | Source | License |
 |---|---|---|---|
+| [davinci-resolve-mcp](skills/davinci-resolve-mcp/SKILL.md) | Control DaVinci Resolve with AI via MCP — DavinciClaude panel + remote MCP (44 tools, OAuth, credits) and two open-source local servers (37/390 and 48 tools). Install, Resolve settings, which route when, honest limits. | [link](https://github.com/samuelgursky/davinci-resolve-mcp) | MIT |
 | [anime-cel](skills/reelmimic/skills/anime-cel/SKILL.md) | Make Japanese TV-anime style videos (MP4) with code — cel-shaded characters with tapered line art, big detailed eyes, hair clumps with a specular band, comed... | — | — |
 | [anything2explainer](skills/anything2explainer/SKILL.md) | 给一个主题，产出一条黑底 MG 风格（幕底可选星点或点阵波）、有配音字幕章节进度条的科普讲解视频（中文或英文；Remotion 代码动画；时长由用户定，常用 3–5 分钟）。内含可编译模板、图元库、配音/分镜/渲染工具、风格与动效规范、多 agent 分工协议与 QC 判据，以及一条完整样片（《RAG 与知识库》... | [link](https://github.com/Vincentwei1021/anything2explainer) | PolyForm Noncommercial |
 | [blender-product-film](skills/reelmimic/skills/blender-product-film/SKILL.md) | Premium 3D product films rendered in Blender (headless, GPU) — dark studio, rim light, light sweeps, glass/liquid/metal materials, condensation and bubbles, ... | — | — |
@@ -197,7 +198,7 @@ All assets are synced — scripts, references, audio, images, 3D models and temp
 
 ## Assets — everything synced
 
-- All 140 skills with their scripts, references, templates, audio, images and 3D models are in this repo (2026-12-11 sync, no size-based skipping).
+- All 141 skills with their scripts, references, templates, audio, images and 3D models are in this repo (2026-12-11 sync, no size-based skipping).
 - Largest single file: 38 MB (`directing-stickman-videos` reference video) — under GitHub's 100 MB per-file limit, so nothing needed splitting.
 - Only exclusions: `.git` internals of vendored skill checkouts, `.write-lock` markers, and `.pyc` bytecode (not skill content).
 
