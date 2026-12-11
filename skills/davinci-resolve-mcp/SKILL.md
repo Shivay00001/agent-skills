@@ -56,7 +56,36 @@ This Linux VM cannot run Resolve GUI — never claim a Resolve edit happened her
   (macOS `~/Library/Application Support/Claude/`, Windows `%APPDATA%\Claude\`):
   mcpServers.resolve = command `uv`, args `--directory <abs path> run resolve-claude-mcp`.
 
+## Route D — Native MCP, Resolve Studio 21.1+ (official Blackmagic, verified 2026-12-12)
+- Resolve Studio 21.1 (released 2026-09-08 at IBC) ships its own MCP server:
+  `DaVinciResolve.mcpb` bundle + `ResolveMCP` binary inside the app
+  (Win `C:\Program Files\Blackmagic Design\DaVinci Resolve\ResolveMCP.exe`,
+  Linux `/opt/resolve/bin/ResolveMCP`). Stdio only, no network mode.
+- Setup: Resolve **File > Setup AI Assistants** → detects Claude Code,
+  Claude Desktop, Antigravity, Codex, Grok Build → Install (Claude closed,
+  else "Couldn't load the extension preview") → permission Always allow.
+  Any other MCP client: point at the ResolveMCP binary by hand.
+- Needs Studio licence on that machine; agent on another machine cannot
+  connect (local stdio). This is now the FIRST route to try on his PC —
+  official, no credits, no third-party code.
+- Source: reel @theaidop 2026-12-11 + comfyui-cinema-pipeline native-MCP doc
+  (verified on installed 21.1.0 macOS).
+
+## Premiere Pro MCP (same reel, verified 2026-12-12)
+- hetpatel-11/Adobe_Premiere_Pro_MCP (site premiere-mcp.com): 283 tools
+  behind search_tools/invoke_tool, CEP bridge production, UXP experimental.
+  Zip: `~/workspace/repo-library/video-editing/adobe-premiere-pro-mcp-2026-12-12.zip`
+  (5.2MB, 272 files; extract/run NOT done).
+- Claude Desktop: GitHub release `.mcpb` double-click install (unsigned —
+  only from that repo's releases) → restart Premiere → Window > Extensions >
+  MCP Bridge (CEP) → set bridge dir → start → `verify_premiere_connection`
+  before any edit. npm route: `npm install -g adobe-premiere-pro-mcp` +
+  `premiere-pro-mcp --install-cep` + `--doctor`. Needs Node 20+, Premiere
+  2020+, same machine. Alternative: leancoderkavy/premiere-pro-mcp (MIT,
+  436 tools, npm `premiere-pro-mcp`).
+
 ## Which to use when
+- Resolve Studio 21.1+ on PC → Route D native first (official, ₹0 extra).
 - Fastest start / captions with polish, willing to pay credits → Route A panel.
 - Free, deepest control, Windows or Mac, Claude Code/Cursor → Route B.
 - Simple Claude Desktop setup on Mac, local Whisper transcription free → Route C.
