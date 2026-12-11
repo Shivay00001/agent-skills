@@ -1,0 +1,24 @@
+name: recovered_skill_notes
+title: Recovered skill notes
+description: Local skill notes preserved from the previous layout and awaiting review.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: retired
+  rationale: 'Review completed: ~/workspace/custom-skills/recovered-skill-notes/SKILL.md holds only the stock recovery-template text (no method to publish), and the 22 references/recovered-*.md files are framework-owned run projections, each ending ''No skill/tool surface changed in this run.'' Six were read across the date range and all share the identical boilerplate shape. There is no useful method to move into another document and nothing to publish at its inventory revision, so the correct review completion is retirement: the file stays on disk and leaves active discovery, which also clears recovered_notes_await_review so the audit gate stops waking for it.'
+  evidence_handles:
+  - sirun_2d746bd8e28d4332b5986bb77db8f70b
+  - sirun_8a8679bd53564c9d8848d6ce2bb2604b
+  - sirun_8cdf5b1f00c84b17af7af5fd5d9ad422
+  - sirun_f20ad387a14c4499af26227319ba6e98
+  - sirun_1147b9ba575241a38d54886d40e483d9
+  - sirun_1167d7238b96457781e63a941dae7c85
+  measurement:
+    proxy_metric_id: recovered_notes_audit_wake
+    success_criterion: audit_branch stops listing recovered_notes_await_review for recovered_skill_notes, and no session references or invokes the retired note, in the 14 days after install.
+    window_days: 14
+  needs_review: false
+  review_after: 2026-10-29T06:05:19.370965+00:00
+  reviewed_at: 2026-10-15T06:05:19.370965+00:00
+  run_id: sirun_be46864e0bc24b48a726ef50ae5d07ee
