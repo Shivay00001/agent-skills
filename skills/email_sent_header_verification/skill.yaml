@@ -1,0 +1,23 @@
+name: email_sent_header_verification
+title: Email Sent Header Verification
+description: Verify the To, CC and subject headers in the Sent mailbox before claiming an email reached its intended recipient.
+category: Communication
+include_in_prompt: true
+amends:
+  skill: email_management
+  reviewed_revision: 2e484d0568f0245fe0bbf94767fd5d135d49edc05014d784ffff85b8b8504529
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 881e0a4c025902561bb75e6940ef303201962d47d87caba7e1fc3b22e713f228
+  - 2e484d0568f0245fe0bbf94767fd5d135d49edc05014d784ffff85b8b8504529
+  measurement:
+    proxy_metric_id: sent_verified_header_mismatch_count
+    success_criterion: Zero Sent verified claims in 14 days where the To or CC header does not match the intended recipient, and every Sent verified claim quotes the To, CC and subject from the Sent mailbox in the same turn.
+    window_days: 14
+  needs_review: false
+  rationale: The audit gate woke for amendment_base_changed and the inventory marks email_sent_header_verification needs_review true with reviewed_revision 881e0a4c025902561bb75e6940ef303201962d47d87caba7e1fc3b22e713f228 against a current email_management revision 2e484d0568f0245fe0bbf94767fd5d135d49edc05014d784ffff85b8b8504529. I read the current base at /opt/muse/skills/email-management/SKILL.md and it still only says to report what the service confirmed after sending and to check the Sent folder when an outcome is uncertain, without comparing To and CC headers against intended recipients, so the correction is not absorbed and still applies. This proposal renews only amends.reviewed_revision to the current base revision and preserves the markdown, scope, include_in_prompt choice, and learning metadata unchanged.
+  review_after: 2026-12-02T08:44:47.178038+00:00
+  reviewed_at: 2026-11-18T08:44:47.178038+00:00
+  run_id: sirun_6e72654355d64162be708e5611985920
