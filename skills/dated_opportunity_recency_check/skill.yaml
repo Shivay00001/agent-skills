@@ -1,0 +1,21 @@
+name: dated_opportunity_recency_check
+title: Dated-opportunity recency check
+description: Confirm a dated opportunity is still live and its deadline current by checking the official source before you present it or act on it.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-4b753824
+  - assistant-msg-14bb6e56-6b65-5221-8f5a-824d2a506147
+  - assistant-msg-3d1d0290-df74-037b-0f5d-2f413b2c4071
+  measurement:
+    proxy_metric_id: stale_opportunity_presentation_count
+    success_criterion: Zero user-facing corrections in 14 days where a presented dated opportunity turns out expired, closed, or non-existent, and zero repeats of a deadline already corrected in this window, with every presented deadline citing the official page checked and the check date in the same turn.
+    window_days: 14
+  needs_review: false
+  rationale: 'WHAT keeps failing: PRTF Demo Day was verified against the official form on 2026-11-05 (assistant-msg-4b753824, Applications close 2 November 2026), yet delegated funding runs later the same day presented PRTF again as apply today, described as the third time the wrong date appeared. The existing skill told the agent to withdraw a dead item and remove it from the radar log, but it did not tell the agent to check prior corrections before presenting or to re-check a delegated worker deadline before relaying it, so the correction did not stop the next run. WHY this change addresses it: the update adds a dead-list check first, a never-relay-verbatim worker re-check, and a same-turn correction record in the radar log, closing the exact gaps the repeat exposed. It preserves the original method, scope, and include_in_prompt choice, and its measurement window expired on 2026-11-04, so this is a review of weak guidance rather than a re-proposal inside a live window. Other findings were checked and not proposed: the Yoola count error is covered by batch_count_reconciliation inside its window to 2026-11-13, and the listings-pause drift is a schedule action for the pending user decision, not a skill gap.'
+  review_after: 2026-11-19T10:46:22.098204+00:00
+  reviewed_at: 2026-11-05T10:46:22.098204+00:00
+  run_id: sirun_b5498085bd43476194f5dbadc5d0326c
