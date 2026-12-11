@@ -8,7 +8,7 @@ Private repo. Skills are used by Muse (Nerc) for VisionQuantech builds, video/re
 ## How to use
 
 Clone this repo and point your agent at `skills/<name>/SKILL.md`. Each skill folder is self-contained (SKILL.md + scripts/references).
-Large media assets (audio/images/3D, and any file ≥1 MB) stay local in `~/workspace/custom-skills/` — see **Skipped assets** below.
+All assets are synced — scripts, references, audio, images, 3D models and templates included. Nothing is size-skipped; the largest single file is 38 MB, under GitHub's 100 MB per-file limit.
 
 ## Business & Copy (1)
 
@@ -194,11 +194,11 @@ Large media assets (audio/images/3D, and any file ≥1 MB) stay local in `~/work
 | [zach-3d-films](skills/claude-animation-skills/zach-3d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) entirely in code with three.js, in the style of Zack D. Films-type videos. The same skill as /zach-d-film... | — | — |
 | [zach-d-films](skills/claude-animation-skills/zach-d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with three.js. Procedural cartoon people, pro... | — | — |
 
-## Skipped assets (stay local)
+## Assets — everything synced
 
-- **155 files ≥1 MB** (audio packs, images, 3D models, git packs) — kept in local `~/workspace/custom-skills/` only.
-- **2023 binary media files <1 MB** (images/audio/3D/fonts) — kept local; SKILL.md files referencing them still work from a local checkout.
-- The full local list lives in the sync log `agent-skills-sync-2026-12-11.md` (repo-library folder, not in this repo).
+- All 139 skills with their scripts, references, templates, audio, images and 3D models are in this repo (2026-12-11 sync, no size-based skipping).
+- Largest single file: 38 MB (`directing-stickman-videos` reference video) — under GitHub's 100 MB per-file limit, so nothing needed splitting.
+- Only exclusions: `.git` internals of vendored skill checkouts, `.write-lock` markers, and `.pyc` bytecode (not skill content).
 
 ## Repo library
 
