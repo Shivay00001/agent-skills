@@ -1,0 +1,21 @@
+name: session_gated_publish
+title: Session-gated scheduled publishing
+description: Probe auth sessions at the start of a scheduled publish run, publish to every route whose session is valid, bank drafts for the rest, and surface one batched login request instead of failing the run.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - c1d6493d-f1cd-4ace-b425-2993de4a6999
+  - 970d538d-9843-47d2-b9d5-53f036545878
+  - assistant-msg-743d95ee-9f36-de8a-99e8-3bb3c57fbf15
+  measurement:
+    proxy_metric_id: retired_skill_invocation_count
+    success_criterion: No session references or invokes session_gated_publish in 14 days, and gated publish work follows user_gated_work instead.
+    window_days: 14
+  needs_review: false
+  review_after: 2026-11-14T08:53:31.957116+00:00
+  reviewed_at: 2026-10-31T08:53:31.957116+00:00
+  run_id: sirun_3986fb1dc13649ef8e515e0050168afa
+  rationale: 'Retirement half of the learned-skill consolidation: its probe-first, bank-drafts and ask-once mechanism is preserved in user_gated_work, so the superseded file leaves active discovery.'
