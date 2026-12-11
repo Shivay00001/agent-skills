@@ -1,0 +1,25 @@
+name: verify_before_claim_or_filing
+title: Verify before claim or filing
+description: Checks the exact source before a negative existence claim, an absence claim, a dated opportunity lapse claim, or an identity filing, so a partial read never becomes a false claim or a wrong submission.
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-a6ac3e86
+  - assistant-msg-de6bd078
+  - assistant-msg-ab5ce4a3
+  - assistant-msg-96e55e19
+  measurement:
+    proxy_metric_id: verify_before_claim_correction_count
+    success_criterion: Zero user corrections or same day retractions of a dated opportunity lapse claim in 14 days, and every lapse claim carries its quoted official page check with the check date in the same turn.
+    window_days: 14
+  needs_review: false
+  rationale: 'SPARKS 2.0 was declared lapsed on three surfaces in one window (assistant-msg-a6ac3e86, assistant-msg-de6bd078, assistant-msg-ab5ce4a3) and retracted the same day (assistant-msg-96e55e19) after the official page was opened and read Applications Open with deadline 7 December 2026. The lapse removed the item from the active tap list, which is the downstream drop path this managed skill already gates for negative existence claims, but the skill did not name a dated opportunity lapse, close, expiry, or end as a negative claim needing the same live official page check, three distinct outcomes, cannot check rule, and record before downstream removal. The update adds that symmetric check at the inventory revision d112ee96f337d40104f99444029f4a49864beabbd7dc23ba0c1269bb7ca25ab1, preserves every existing method and the include_in_prompt choice, and its prior window expired 2026-11-15. Consolidation was reviewed across the 10 active learned skills with no merge proposed because the claim classes are distinct. Other window leads were checked and not proposed: the Gumroad PST reset correction was a single self corrected instance, AgentMail and google.com pauses are healthy gating already covered by user gated work and the outreach sender guard, suppressed handoffs match the token economy rule, and the 120 terminal failures show no reusable mechanism.'
+  review_after: 2026-12-08T08:44:38.782021+00:00
+  reviewed_at: 2026-11-24T08:44:38.782021+00:00
+  run_id: sirun_ff8e31049ac54d9788958c02150fab7a
