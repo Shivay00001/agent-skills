@@ -1,0 +1,25 @@
+name: verify_before_delivery_claim
+title: Verify Before Claiming Delivery
+description: Verify a live link and a browser download before claiming delivery, by opening the exact link and exercising its core function and by confirming the downloaded file on disk.
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - sirun_385a3a19e8be42099c160a732d67aa30
+  - sirun_792059b54a344b4b9d5c3d6631279801
+  - assistant-msg-e429525b-d7cd-b5fa-8099-a111e38318cf
+  - 6f0db22b-c474-4eb1-b27a-1ddb0180c781
+  measurement:
+    proxy_metric_id: verified_delivery_claim_mismatch_count
+    success_criterion: Zero user corrections of a live or working announcement within 48 hours of the announcement in 14 days, and zero browser downloads reported complete without a quoted on-disk path and size in 14 days.
+    window_days: 14
+  needs_review: false
+  rationale: 'Ten active learned skills meet the consolidation threshold. The two expired-window verify skills share one mechanism: a platform confirmation (a render, a 200, a toast, a service acceptance) is a claim, not proof, so check the delivery in its actual destination before announcing it. local_verify_before_live_claim (review_after 2026-11-03) checks the exact public link and exercises the core function; verify_browser_download (review_after 2026-11-05) checks the file on disk with name and size. Merging them preserves every method from both sources in one discoverable skill and takes the active learned count from 10 to 9. The duplicate-send failure in this window (71 sent against 59 distinct threads, same Kings Estates follow-up twice within 18 seconds) was not used to justify a new skill: it is already covered by outreach_sender_reputation_guard, which teaches a Sent check before each send and is inside its window to 2026-11-21, and by batch_count_reconciliation, which teaches dedup against earlier batches and is inside its window to 2026-11-13, while OutreachOS v1.15.0 already shipped suppression and CSV dedupe. The GMB staged asks are covered by user_gated_work, inside its window to 2026-11-14. No other expired pair shares a mechanism.'
+  review_after: 2026-11-24T09:22:04.702192+00:00
+  reviewed_at: 2026-11-10T09:22:04.702192+00:00
+  run_id: sirun_8645bd2e79c641668bc52c09eb1b1a97
