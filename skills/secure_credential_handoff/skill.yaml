@@ -1,0 +1,24 @@
+name: secure_credential_handoff
+title: Secure Credential Handoff
+description: Keep live secrets and verification codes out of chat by routing them to safe channels and capping retry loops at two attempts.
+category: Privacy
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - assistant-msg-0bb8d8c5
+  - assistant-msg-f01c0469
+  - assistant-msg-2d809aab
+  - assistant-msg-f09b25be
+  - assistant-msg-6137ca99
+  - assistant-msg-cc5610e5
+  measurement:
+    proxy_metric_id: retired_skill_invocation_count
+    success_criterion: No session references or invokes secure_credential_handoff in 14 days, and gated credential work follows user_gated_work instead.
+    window_days: 14
+  needs_review: false
+  rationale: 'Retirement half of the learned-skill consolidation: its safe-routing, ask-once and retry-cap mechanism is preserved in user_gated_work, so the superseded file leaves active discovery.'
+  review_after: 2026-11-14T08:53:31.957116+00:00
+  reviewed_at: 2026-10-31T08:53:31.957116+00:00
+  run_id: sirun_3986fb1dc13649ef8e515e0050168afa
