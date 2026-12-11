@@ -1,0 +1,23 @@
+name: rolling_window_submission_gate
+title: Gate submissions on a rolling window
+description: Check a portal rolling limit against the actual last submission time before submitting, and schedule the next attempt only after the window clears.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-b72b844e
+  - assistant-msg-64486757
+  - assistant-msg-87b7aa6f
+  - assistant-msg-6195cd06
+  - 4e6b469d-10a9-4500-88ba-de8dd1fbeaa3
+  measurement:
+    proxy_metric_id: rolling_window_early_attempt_count
+    success_criterion: Zero submission attempts made before the computed next eligible time on a rolling-limited portal, and every limit-blocked run reports 0 submitted with the window, last actual time and next eligible time named.
+    window_days: 14
+  rationale: 'WHAT keeps failing: on 2026-10-31 the Yoola batch 3 run at the fixed 14:00 time was blocked because the prior batch actually submitted at 14:25, and the portal limit is rolling 24 hours, not calendar day, so the run was 25 minutes early, submitted 0 games, and its cron status still read succeeded. WHY this change addresses it: no existing skill gates a submission on the actual last submission time, and the outreach sender reputation guard classifies email provider responses rather than portal rolling windows. A worker that records actual completion time, checks the limit before submitting, and schedules the retry after the computed eligible time would not have run early and would have reported 0 submitted with the next eligible time instead of a success status.'
+  needs_review: false
+  review_after: 2026-11-14T08:53:31.957116+00:00
+  reviewed_at: 2026-10-31T08:53:31.957116+00:00
+  run_id: sirun_3986fb1dc13649ef8e515e0050168afa
