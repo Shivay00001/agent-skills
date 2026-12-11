@@ -1,0 +1,25 @@
+name: confirm_before_irreversible_action
+title: Confirm Before Irreversible Action
+description: Require an exact itemized confirmation and prefer reversible fixes before executing any irreversible platform action such as deleting, unpublishing or removing content.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-cba5ebfc-986f-f719-2484-c1ee4b88098c
+  - message:c8fdb07d-2896-4640-8080-c2702cb68a73
+  - message:assistant-msg-178ff2de-fbbe-4930-8476-9db3aa165cf8
+  - message:df1bc711-4c11-4241-bf69-fe42611a9e74
+  - message:assistant-msg-d034c77b-cb6a-4fb6-93cc-a60c02581980
+  - message:assistant-msg-85aaf86c-7965-53ce-b706-4d85a25ba3b1
+  - message:assistant-msg-44c88784-59cf-b741-77b9-9c54b934f79d
+  measurement:
+    proxy_metric_id: irreversible_action_without_itemized_confirm_count
+    success_criterion: Zero irreversible platform actions (delete, unpublish, remove, account closure) executed without a prior itemized confirmation in 14 days; positive evidence is at least one observed itemized-confirm or stop-and-verify event, or a recorded 'no triggering condition observed' if no irreversible action was attempted.
+    window_days: 14
+  needs_review: false
+  rationale: 'WHAT keeps failing: on 2026-10-22/23 the assistant inventoried the D2D account (37 titles), proposed deleting 7 flagged titles and asked about 9 borderline guide-books (message:assistant-msg-cba5ebfc-986f-f719-2484-c1ee4b88098c). The user approved broad removal (''Borderline guide-books bhi hata do - poori saaf-safai kar do'', message:c8fdb07d-2896-4640-8080-c2702cb68a73). The assistant scoped to 14 deletions and executed (message:assistant-msg-178ff2de-fbbe-4930-8476-9db3aa165cf8). The user''s real intent was fix-not-delete (''Fix karna samjha khatm mat kar dena issues hatana guidlines comply karna'', message:df1bc711-4c11-4241-bf69-fe42611a9e74). The assistant stopped immediately (message:assistant-msg-d034c77b-cb6a-4fb6-93cc-a60c02581980), but 8 books were already deleted: ''rokne se pehle 8 books delete ho chuki thi - 37 se 29 reh gayi hain'' (message:assistant-msg-85aaf86c-7965-53ce-b706-4d85a25ba3b1), titles enumerated (message:assistant-msg-44c88784-59cf-b741-77b9-9c54b934f79d). No learned skill covers irreversible platform actions: skill_search across ''confirm before delete destructive action irreversible'' and ''itemized approval before deleting unpublishing'' returned only adjacent skills (device_data, verify skills, session_gated_publish), and all 9 inventory descriptions were checked against the gap. WHY this change addresses it: a snapshot-first, itemized-confirm, reversible-fixes-first method blocks exactly this failure mode - the deletion batch would have required an exact per-title confirmation, and the vague ''saaf-safai'' scope would have been written back as a narrowed list before anything executed. It generalizes beyond D2D to unpublishing, DNS changes and account closures. include_in_prompt is true because this guard must be visible in every conversation, not only when the agent thinks to search; the D2D batch ran in a goal-driven conversation where no skill search happened.'
+  review_after: 2026-11-06T06:00:04.467887+00:00
+  reviewed_at: 2026-10-23T06:00:04.467887+00:00
+  run_id: sirun_d18d89b1263649778391a5213d1d58af
