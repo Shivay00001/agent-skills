@@ -270,5 +270,6 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 | [mcp-market-skills-vetting](skills/mcp-market-skills-vetting/SKILL.md) | MCP Market Agent Skills directory — honest "142k free" verdict, vetting gate before installing third-party SKILL.md, VQ listing angle | Reel DZu9DQ7TGvw triage 2026-12-12 | Own |
 - [human-writing-gate](skills/human-writing-gate/SKILL.md) — AI writing tells hatane ka quality gate (humanizer + watermarks-remover + StoryScope lesson; detector guarantee nahi)
 - `cinematic-film` — narrated cinematic documentary/explainer films from code (Skia board + camera, word-timed hits, SFX/captions); upstream Moh4696/cinematic-skill MIT, audited 2026-12-12
+- [copy-any-style](skills/copy-any-style/SKILL.md) — study a reference animation's style (pacing/camera/colour/captions) and make a new original film from proven Blender/2D recipes, detail+pace gates; style only, never assets/characters/voice (MIT source).
 - [ai-clone-video](skills/ai-clone-video/SKILL.md) — AI clone / talking avatar video, open-source route (LongCat/MuseTalk), consent-only gate
 - [local-bridge-mcp](skills/local-bridge-mcp/SKILL.md) — VS Code workspace as remote MCP for Claude/ChatGPT/Gemini, safe tunnel/token config
