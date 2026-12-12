@@ -264,3 +264,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 - [jellykit-viral-tools-distribution](skills/jellykit-viral-tools-distribution/SKILL.md) — JellyKit case study: one-line bookmark-bait post + privacy-first free-tools hub distribution
 - [hybrid-3d-explainer-shorts](skills/hybrid-3d-explainer-shorts/SKILL.md) — real-photo hook + X-ray wipe into Blender 3D cutaway explainer Shorts, audio-beat frame sync, 3D subscribe outro (pandeymynk, MIT; untested, Blender/GPU needed)
 - [yc-directory-lead-engine](skills/yc-directory-lead-engine/SKILL.md) — YC directory lead pipeline: filter hiring/small-team, enrich, verify, personalized outreach; Icypeas paid gate noted
+- [microsoft-marketplace-cosell](microsoft-marketplace-cosell/SKILL.md) — Microsoft Marketplace publish free/3% fee, co-sell $100k bar, WeTransact paid skip (verified 2026-12-12)
