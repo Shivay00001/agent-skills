@@ -270,3 +270,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 | [mcp-market-skills-vetting](skills/mcp-market-skills-vetting/SKILL.md) | MCP Market Agent Skills directory — honest "142k free" verdict, vetting gate before installing third-party SKILL.md, VQ listing angle | Reel DZu9DQ7TGvw triage 2026-12-12 | Own |
 - [human-writing-gate](skills/human-writing-gate/SKILL.md) — AI writing tells hatane ka quality gate (humanizer + watermarks-remover + StoryScope lesson; detector guarantee nahi)
 - `cinematic-film` — narrated cinematic documentary/explainer films from code (Skia board + camera, word-timed hits, SFX/captions); upstream Moh4696/cinematic-skill MIT, audited 2026-12-12
+- [ai-clone-video](skills/ai-clone-video/SKILL.md) — AI clone / talking avatar video, open-source route (LongCat/MuseTalk), consent-only gate
