@@ -280,3 +280,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 - [reanimate](skills/reanimate/SKILL.md) — reverse-engineer any animation frame-by-frame, rebuild original, verify by frame comparison (MIT upstream NiazMorshed2007/reanimate)
 - [plugkit-social-mcp](plugkit-social-mcp/SKILL.md) — PlugKit social MCP verified: $49/mo, native CLIs ₹0 preferred, client angle
 - [visualize-explainer](skills/visualize-explainer/SKILL.md) — interactive 3D/2D visual explainer (Aaryan1524/Visualize, MIT)
+- [claude-basic-games](skills/claude-basic-games/SKILL.md) — basic playable browser games with Claude, VQ games-hub shipping method
