@@ -20,3 +20,12 @@ Source reel: @neurobyte96 De4JVNdJQ1H — claim aadha sach, neeche correction.
 - Client pitch me: "MIT open-weight model, vendor lock-in nahi" sovereign angle; delivery API/Coding Plan se, cost client ka (founding terms).
 - VQ Agent Core ka brain candidate: GLM API sasta + 1M context, Groq free ke baad fallback lane. Pehle Hindi/Hinglish quality test, phir wire karo.
 - Free lane band ho jaye to fallback: Groq free tier + Coding Plan Lite $18 (pehle client ke baad hi).
+
+## CLI test VM pe (2026-12-12, khud chalaya)
+- Install workspace-local (global nahi): `mkdir ~/workspace/zcode-cli-test && cd ~/workspace/zcode-cli-test && npm init -y && npm install zcode-app-cli@latest` → 4.2.0-53 (unofficial, MIT, kingsword09/zcode-cli), runtime 0.18.4, Node v24.22.1 pe chala, 8 packages 20s.
+- `./node_modules/.bin/zcode --help` OK: commands login [zai|bigmodel], doctor, tui, `-p/--prompt` headless, `--model provider/model`, `--no-browser`.
+- `./node_modules/.bin/zcode doctor --json` OK: config ok:true, setting.json loaded, MCP enabled 0 servers.
+- Bina login prompt: `zcode -p 'Reply with exactly: ok'` → "Model access is not configured. Run /login or /setup... No model request was sent." (koi fake success nahi)
+- Headless VM pe login pehle credential store maangta hai: "System credential storage is unavailable... Secret Service, ZCODE_CREDENTIAL_SECRET, or ZCODE_CREDENTIAL_SECRET_FILE (32–4096 bytes)". Secret env set karke `zcode login zai --no-browser` (TTY me) → "Open this URL to sign in: https://chat.z.ai/..." OAuth URL diya. Login complete NAHI kiya — Shivay ka Google OAuth tap lagega; secret file 0600 workspace ke bahar safe jagah rakho, repo me kabhi nahi.
+- **Free nightly lane CLI se chal sakti hai (docs evidence):** package docs CONFIGURATION.md — Start Plan (nightly free card wala plan) same ZCode OAuth login use karta hai, model `account:zai-start-plan/<model>` `--model` se select hota hai, requests paid Coding Plan pe fallback NAHI karte. Server hi grants/quota decide karta hai, isliye final proof login ke baad ek raat-window prompt + `/quota` card se milega.
+- Login ke baad test command: `zcode --model account:zai-start-plan/GLM-5.3-Flash -p 'Reply with exactly: ok'` raat 20:30–06:30 IST window me, phir `/quota` balance check.
