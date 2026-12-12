@@ -266,3 +266,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 - [yc-directory-lead-engine](skills/yc-directory-lead-engine/SKILL.md) — YC directory lead pipeline: filter hiring/small-team, enrich, verify, personalized outreach; Icypeas paid gate noted
 - [microsoft-marketplace-cosell](skills/microsoft-marketplace-cosell/SKILL.md) — Microsoft Marketplace publish free/3% fee, co-sell $100k bar, WeTransact paid skip (verified 2026-12-12)
 - `clean-architecture-prompt` — Architecture-first prompt: folder structure, separated logic, state ownership before building/refactoring.
+- [claude-social-connectors](skills/claude-social-connectors/SKILL.md) — IG+YouTube in Claude via third-party MCP connectors (Buffer/Metricool/Upload-Post); no official connector, free-tier caps, scam guard (verified 2026-12-12)
