@@ -34,9 +34,15 @@ mastered -14 LUFS / 48 kHz. Mandatory 5-still preview gate before full render.
   no text/watermark) — check frame before use.
 
 ## Honest limits
-- NOT tested by us yet (2026-12-12): repo content failed an execution-risk
-  check in the sandbox, so no script was run. Treat render times/quality as
-  unverified until a test render on a machine with Blender.
+- Smoke test 2026-12-12 (Shivay confirmed running scripts): env check ran
+  clean (exit 0) — Python 3.12.3, ffmpeg/ffprobe 8.1.2, numpy OK;
+  **Blender MISSING in this VM** (not in PATH, /usr/bin, /opt, or home).
+  Outro script py_compile OK; direct run fails as expected:
+  `ModuleNotFoundError: No module named 'bmesh'` (bpy/bmesh exist only
+  inside Blender). No render output produced here; render times/quality
+  remain unverified until a Blender 4.x/5.x host (Shivay's PC) runs the
+  preview-only outro. VM RAM available was ~619 MB — EEVEE 1080x1920
+  here is impractical even if Blender were installed.
 - Blender EEVEE in this VM / Oracle A1: no GPU, disk constrained — full render
   likely slow or impractical here; realistic home is Shivay's PC or a
   Blender-capable host. Do not promise same-day renders from the sandbox.
@@ -67,7 +73,11 @@ mastered -14 LUFS / 48 kHz. Mandatory 5-still preview gate before full render.
    yuv420p, 48 kHz), frame-check + hook-monitor, then upload per daily
    video rules.
 
-## Test steps (pending Shivay go-ahead to run repo code)
-- Confirm Blender availability/version on target machine.
-- Env check, then outro-only render (106 frames) as smoke test; inspect frames.
+## Test steps
+- DONE 2026-12-12 in sandbox: env check + py_compile + outro attempt
+  (blocked: no Blender — see Honest limits).
+- On Shivay's PC/Blender host: install Blender 4.x/5.x, run
+  `scripts/check_env.sh`, then outro preview-only render
+  (`blender -b --python scripts/render_subscribe_outro.py -- --out-dir <dir> --preview-only`),
+  frame-check 4 previews (no clipped text), then full 106-frame outro.
 - One 20 s sample topic end-to-end; measure render time; hook-monitor score.
