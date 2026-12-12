@@ -276,3 +276,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 - [ai-clone-video](skills/ai-clone-video/SKILL.md) — AI clone / talking avatar video, open-source route (LongCat/MuseTalk), consent-only gate
 - [local-bridge-mcp](skills/local-bridge-mcp/SKILL.md) — VS Code workspace as remote MCP for Claude/ChatGPT/Gemini, safe tunnel/token config
 - [cloudflare-security-audit](skills/cloudflare-security-audit/SKILL.md) — Cloudflare 6-phase multi-agent security audit (MIT, adversarial verification)
+- [superpowers-methodology](skills/superpowers-methodology/SKILL.md) — obra/superpowers plan-first/TDD/verify methodology for serious builds
