@@ -265,3 +265,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 - [hybrid-3d-explainer-shorts](skills/hybrid-3d-explainer-shorts/SKILL.md) — real-photo hook + X-ray wipe into Blender 3D cutaway explainer Shorts, audio-beat frame sync, 3D subscribe outro (pandeymynk, MIT; untested, Blender/GPU needed)
 - [yc-directory-lead-engine](skills/yc-directory-lead-engine/SKILL.md) — YC directory lead pipeline: filter hiring/small-team, enrich, verify, personalized outreach; Icypeas paid gate noted
 - [microsoft-marketplace-cosell](skills/microsoft-marketplace-cosell/SKILL.md) — Microsoft Marketplace publish free/3% fee, co-sell $100k bar, WeTransact paid skip (verified 2026-12-12)
+- `clean-architecture-prompt` — Architecture-first prompt: folder structure, separated logic, state ownership before building/refactoring.
