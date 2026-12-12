@@ -2,6 +2,7 @@
 
 Source: Karan Soun reel DgkQEszqGXW (2026-12-05) — "72 agents for Claude Code, whole repo free".
 Verified 2026-12-12: github.com/affaan-m/ECC, MIT, ~319k stars, v2.2.3.
+Re-verified 2026-12-12 (farzi_omer reel Dg2CEiDt7Ia): 321,552 stars, 47,059 forks, MIT, pushed 2026-12-10. Reel numbers (60+ agents/250+ skills/80+ hooks) understate actual counts (72/328/~99). "CEO shocked" = unverified hype, no primary source. Reel install command `npx secret-repo@latest` is a placeholder/fake — official only: plugin marketplace or `npx ecc-universal setup`.
 Library zip counted directly: agents/ = 72 entries, skills/ = 328 dirs, commands/ ~99 shims.
 Zip: ~/workspace/repo-library/ai-agents/ECC-2026-12-10.zip (39MB, 6,757 files). Not extracted/run.
 
