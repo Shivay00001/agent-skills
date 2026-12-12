@@ -262,3 +262,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 
 - ghost-editor, claude-shorts, openmontage-video-studio — video-editing Claude skills verified 2026-12-12 (reel DgzoGAXSTTe); anything2explainer + ffmpeg-skill already in library. OpenMontage AGPL-3.0 gate noted.
 - [jellykit-viral-tools-distribution](skills/jellykit-viral-tools-distribution/SKILL.md) — JellyKit case study: one-line bookmark-bait post + privacy-first free-tools hub distribution
+- [hybrid-3d-explainer-shorts](skills/hybrid-3d-explainer-shorts/SKILL.md) — real-photo hook + X-ray wipe into Blender 3D cutaway explainer Shorts, audio-beat frame sync, 3D subscribe outro (pandeymynk, MIT; untested, Blender/GPU needed)
