@@ -285,3 +285,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 - [baileys-whatsapp](skills/baileys-whatsapp/SKILL.md) — Baileys unofficial WhatsApp QR connect, personal replies only, never bulk (ban risk)
 
 - `make-the-film` — code-drawn short film/motion graphics (Apache-2.0 upstream), ADOPT for daily 2D video
+- `autoae-prompt-world` — AutoAE Prompt World motion-graphics Skill library, reel DguvvmChKCr triage 2026-12-12, ADAPT record-only (paid credits, structure steal for own style skills)
