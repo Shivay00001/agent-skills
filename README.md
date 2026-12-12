@@ -40,6 +40,7 @@ All assets are synced — scripts, references, audio, images, 3D models and temp
 |---|---|---|---|
 | [a11y-audit](skills/a11y-audit/SKILL.md) | Accessibility audit skill for scanning, fixing, and verifying WCAG 2.2 | [link](https://github.com/dequelabs/axe-core) | MIT |
 | [Antigravity 3 Plugins — Mobbin, Context7, Supabase](skills/antigravity-3-plugins/SKILL.md) | (no description in SKILL.md) | — | MIT |
+- [opencode-antigravity-bridge](skills/opencode-antigravity-bridge/SKILL.md) — OpenCode free models + Antigravity safe bridge (shared workspace/MCP, BYOK limits honest)
 | [Confirm Before Irreversible Action](skills/confirm_before_irreversible_action/SKILL.md) | (no description in SKILL.md) | — | — |
 | [cut-the-curve](skills/cut-the-curve/SKILL.md) | The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-sc... | [link](https://github.com/heygen-com/hyperframes) | Apache-2.0 |
 | [cut-the-curve](skills/reelmimic/skills/cut-the-curve/SKILL.md) | The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-sc... | — | — |
