@@ -256,3 +256,4 @@ All assets are synced — scripts, references, audio, images, 3D models and temp
 All 62 downloaded source repos with links, stars and verdicts: [`docs/repo-library.md`](docs/repo-library.md).
 Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.md`](docs/skills-triage-2026-12-11.md).
 - [sleepytoken](skills/sleepytoken/SKILL.md) — leftover AI subscription quota overnight: notes/sessions mine, ideas rank, agents parallel build, morning report (MIT Rust CLI)
+- [wepocketmodel-on-device](skills/wepocketmodel-on-device/SKILL.md) — Tencent WeChat AI WePM 2B/4B unified on-device model: generation + embeddings + typed decisions in one Apache-2.0 checkpoint, VQ sovereign/offline eval playbook
