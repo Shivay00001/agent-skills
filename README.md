@@ -278,3 +278,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 - [cloudflare-security-audit](skills/cloudflare-security-audit/SKILL.md) — Cloudflare 6-phase multi-agent security audit (MIT, adversarial verification)
 - [superpowers-methodology](skills/superpowers-methodology/SKILL.md) — obra/superpowers plan-first/TDD/verify methodology for serious builds
 - [reanimate](skills/reanimate/SKILL.md) — reverse-engineer any animation frame-by-frame, rebuild original, verify by frame comparison (MIT upstream NiazMorshed2007/reanimate)
+- [plugkit-social-mcp](plugkit-social-mcp/SKILL.md) — PlugKit social MCP verified: $49/mo, native CLIs ₹0 preferred, client angle
