@@ -21,3 +21,6 @@ Source reel: instagram.com/reel/Dgz1u8lhW4r (@the.ai.drill). Claim verified sach
 - Dograh/Kapso voice receptionist STT upgrade candidate (8kHz phone audio native) — test Hindi/Hinglish accuracy vs current Sarvam/browser STT before switching; language list me Hindi confirm karna hai.
 - Batch: call recordings, meeting/podcast transcription, captions for reels (word timestamps).
 - Blocker: Gemini API key abhi nahi hai — AI Studio me Google OAuth se key banana Shivay ka tap hai; key mile toh pehle Hindi sample test, phir integration.
+
+## Update 2026-12-12 (reel Dg2F_r_hkxS @trendcanvas.ai)
+Reel claim re-verified vs blog.google: Transcribe 1 WER 2.2% (prev 2.6%, Artificial Analysis), 93 languages batch / 88 Live, ~30% faster, 8h continuous, diarization <15min, 1,000 custom vocab terms — sab sach. YouTube captions (Shorts samet) isi model pe shift ho rahe hain. Reel khud honest: "numbers authors ke apne hain, khud test nahi kiya" — hamara Hindi test bhi API key ke baad hi hoga.
