@@ -1,0 +1,4 @@
+# Blender AI Director — reel triage 2026-12-12
+Source reel Dgc_i9BzapY @jakintegral: "AI 3D Director Kit v3" $15 Gumroad, 5 skill packs Claude Code/Antigravity/Codex/Cursor, voice/script -> Blender 3D video, comment-Blender funnel.
+Verdict ADAPT (record-only): method real — agent writes bpy Python via Blender MCP, Blender renders; NOT pro artist, low-poly mascot output in demo. Paid kit unnecessary: free MIT arjun988/blender-skills (94 skills, blender-director orchestrator) + ahujasid/mcp-for-blender (safe mode BLENDER_MCP_SAFE_MODE=1). Needs Blender installed + paid agent plan.
+Gates: VM pe Blender nahi — PC only. Shivam order 2026-12-12: daily video 2D motion graphics ASML-style; ye lane sirf jab 3D specifically mange. Never buy $15 kit without approval. MCP = arbitrary Python execution, trusted agent + localhost only.
