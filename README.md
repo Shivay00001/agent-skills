@@ -260,3 +260,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 - [cofounder-vesting-founders-agreement](skills/cofounder-vesting-founders-agreement/SKILL.md) — co-founder equity vesting 4yr/1yr cliff, India reverse-vesting + AoA mirroring, founders' agreement checklist
 
 - ghost-editor, claude-shorts, openmontage-video-studio — video-editing Claude skills verified 2026-12-12 (reel DgzoGAXSTTe); anything2explainer + ffmpeg-skill already in library. OpenMontage AGPL-3.0 gate noted.
+- [jellykit-viral-tools-distribution](skills/jellykit-viral-tools-distribution/SKILL.md) — JellyKit case study: one-line bookmark-bait post + privacy-first free-tools hub distribution
