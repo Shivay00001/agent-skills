@@ -288,3 +288,4 @@ Triage notes for the 2026-12-11 skills batches: [`docs/skills-triage-2026-12-11.
 - `autoae-prompt-world` — AutoAE Prompt World motion-graphics Skill library, reel DguvvmChKCr triage 2026-12-12, ADAPT record-only (paid credits, structure steal for own style skills)
 - `live2d-vtuber-studio` — browser Live2D VTuber studio (Misakago, AGPL code + CC BY-NC-ND assets), post DgyHMGiI-lb triage 2026-12-13, ADAPT own-character only commercial
 - `free-claude-code-proxy` — Free Claude Code local proxy to free-tier providers, AGPL gates
+- `codeframes-anime-scenes` — one-sentence painterly anime landscape in code (Remotion canvas, MIT upstream code-frames), VM-verified still render 2026-12-13, ADOPT for anime nature b-roll
